@@ -1,4 +1,4 @@
-# Hi there, I'm Morad Hashem 👋
+# Hi there, I'm Morad Mahmoud Ahmed Qaid Hashem 👋
 
 ### 🚀 About Me
 I am a passionate **Software Developer** focused on building robust applications using **C#** and the **.NET ecosystem**. Currently, I am expanding my skills to become a **Full Stack Web Developer**.
